@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aijiasu.eu.cc/sitemap.xml
+Sitemap: https://dazhaung.ccwu.cc/sitemap.xml
